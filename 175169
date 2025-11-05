@@ -1,0 +1,24 @@
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CodeEase Toolkit</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <h1>🧠 CodeEase Toolkit</h1>
+    <p>20+ Mini Tools to Make Coding Easier (HTML + CSS + JS)</p>
+  </header>
+
+  <main id="projectsContainer" class="grid"></main>
+
+  <footer>
+    <p>Built by <strong>You</strong> — Growing one tool at a time 🚀</p>
+  </footer>
+
+  <script src="js/projects-data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
